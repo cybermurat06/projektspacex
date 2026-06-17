@@ -34,6 +34,7 @@ class SPProtocolTest {
 
 	@Test
 	void receiveParsesIncomingPhyDataAndKeepsConfiguration() throws IOException, IWProtocolException {
+		// Der Mockito-Test fuer receive() wurde mit KI-Unterstuetzung entworfen und hier angepasst.
 		PhyProtocol phy = mock(PhyProtocol.class);
 		SPProtocol protocol = new SPProtocol(phy);
 		SPMeasurementMsg created = new SPMeasurementMsg("sensor01", "server", 42.5);

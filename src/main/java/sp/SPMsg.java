@@ -64,6 +64,7 @@ public class SPMsg extends Msg {
 
 	/*
 	 * Check the SP header, select the concrete message type and delegate parsing.
+	 * KI-Unterstuetzung wurde genutzt, um diese Trennung mit dem SLP-Beispiel zu vergleichen.
 	 */
 	@Override
 	public Msg parse(String sentence) throws IWProtocolException {
@@ -91,6 +92,7 @@ public class SPMsg extends Msg {
 	}
 
 	protected static long calculateCrc(String data) {
+		// Die CRC32-Nutzung wurde mit KI-Unterstuetzung geprueft und an dieses String-Format angepasst.
 		CRC32 crc32 = new CRC32();
 		crc32.update(data.getBytes(StandardCharsets.UTF_8));
 		return crc32.getValue();
